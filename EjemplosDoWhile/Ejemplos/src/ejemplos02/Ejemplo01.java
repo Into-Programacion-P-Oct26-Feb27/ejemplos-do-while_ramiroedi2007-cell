@@ -26,11 +26,22 @@ public class Ejemplo01 {
     public static void main(String[] args) {
         int contador = 1;
         int suma = 0;
+        String informe = "";
         do {
-        
+            //informe = String.format("%s%d\n",informe,contador);
+            informe = String.format("%d\n",contador);
+            suma = suma + contador;
             contador = contador + 1;
-        } while (contador <= 10); 
-        System.out.printf("%d\n", suma);
+            
+        } while (contador <= 10);
+        informe = String.format("%sla suma es: %d\n",informe, suma);
+        System.out.printf("%s\n",informe);
     }
 
 }
+/*
+1) informe:Se presenta todo los valores del contador que va en orden 
+del 1 al 10 de la condicion y al final la suma
+
+2)informe:Se presenta el ultimo valor del contador que es 10 y la suma al final
+*/
