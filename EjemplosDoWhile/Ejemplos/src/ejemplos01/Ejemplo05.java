@@ -33,3 +33,7 @@ public class Ejemplo05 {
         System.out.printf("%d\n", resultado);
     }
 }
+/*
+El programa eleva un numero a una potencia y da el resultado y los valores ya estan
+predeterminados para que hacer el proceso de potenciacion
+*/

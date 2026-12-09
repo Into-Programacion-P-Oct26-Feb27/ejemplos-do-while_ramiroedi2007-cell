@@ -50,3 +50,7 @@ public class Ejemplo06 {
 
     }
 }
+/*
+El programa nos dice que tabla del multiplicar queremos asi que ingresamos por
+teclado y nos presenta la tabla del multiplicar
+*/
